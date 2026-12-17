@@ -2,40 +2,36 @@
 
 **M. Dharani Teja** · Electronics and Communication Engineering · IIITDM Kurnool
 
-Three two-layer analog boards designed in Altium Designer. Each project includes its schematic, PCB layout and project file.
-
-[Explore all nine 3D views in the portfolio](https://dharaniteja19.github.io/#boards)
+Three two-layer analog boards designed in Altium Designer. Select a preview to open the project folder, or [explore all nine 3D views in the portfolio](https://dharaniteja19.github.io/#boards).
 
 | Battery monitor | Adjustable DC supply | Triangle-wave generator |
 | :---: | :---: | :---: |
-| [![Battery monitor](battery-angled.webp)](#battery-monitor) | [![Adjustable DC supply](supply-angled.webp)](#adjustable-dc-supply) | [![Triangle-wave generator](triangle-angled.webp)](#triangle-wave-generator) |
+| [![Battery monitor](Battery_Monitor/battery-angled.webp)](Battery_Monitor/) | [![Adjustable DC supply](LM317_Adjustable_Supply/supply-angled.webp)](LM317_Adjustable_Supply/) | [![Triangle-wave generator](Triangle_Wave_Generator/triangle-angled.webp)](Triangle_Wave_Generator/) |
 | LM339N | LM317KCS | LM741 |
 
 ## Battery monitor
 
 Four comparator channels drive four LEDs. Trimmers set the individual switching thresholds.
 
-[Project](Battery_Monitor.PrjPcb) · [Schematic](Battery_Monitor_schematic.SchDoc) · [PCB layout](Battery_Monitor_pcb.PcbDoc) · [Download ZIP](battery-altium.zip)
+[Project](Battery_Monitor/Battery_Monitor.PrjPcb) · [Schematic](Battery_Monitor/Battery_Monitor_schematic.SchDoc) · [PCB layout](Battery_Monitor/Battery_Monitor_pcb.PcbDoc) · [Download ZIP](Battery_Monitor/battery-altium.zip)
 
 ## Adjustable DC supply
 
 A single LM317 regulator uses a feedback network, protection diode and terminal blocks. The original project filename retains the dual-channel assignment name.
 
-[Project](Dual_adjustable_LM317_supply_A.PrjPcb) · [Schematic](Sheet1.SchDoc) · [PCB layout](PCB1.PcbDoc) · [Download ZIP](supply-altium.zip)
+[Project](LM317_Adjustable_Supply/Dual_adjustable_LM317_supply_A.PrjPcb) · [Schematic](LM317_Adjustable_Supply/Sheet1.SchDoc) · [PCB layout](LM317_Adjustable_Supply/PCB1.PcbDoc) · [Download ZIP](LM317_Adjustable_Supply/supply-altium.zip)
 
 ## Triangle-wave generator
 
 A switching stage reverses the slope of an integrator to generate a triangular waveform.
 
-[Project](triangular_wave_generator.PrjPcb) · [Schematic](triangular_wave_gen.SchDoc) · [PCB layout](triangular_wave_gen.PcbDoc) · [Download ZIP](triangle-altium.zip)
+[Project](Triangle_Wave_Generator/triangular_wave_generator.PrjPcb) · [Schematic](Triangle_Wave_Generator/triangular_wave_gen.SchDoc) · [PCB layout](Triangle_Wave_Generator/triangular_wave_gen.PcbDoc) · [Download ZIP](Triangle_Wave_Generator/triangle-altium.zip)
 
 ## Opening the designs
 
-1. Download a project ZIP and extract it with the folder structure intact.
-2. Open the corresponding .PrjPcb file in Altium Designer.
-3. Check the schematic and layout together. Regenerate design-rule checks and fabrication outputs for your intended board revision.
-
-Each ZIP contains the project, schematic and board layout. Generate new manufacturing files in Altium Designer before fabrication.
+1. Download and extract the ZIP for one board. Keep the schematic and layout beside the project file.
+2. Open the .PrjPcb file in Altium Designer.
+3. Check the schematic and layout together. Run design-rule checks and regenerate manufacturing outputs before fabrication.
 
 ## Verification and preview notes
 
